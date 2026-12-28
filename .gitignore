@@ -1,0 +1,36 @@
+# Kernel build artefacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+*.order
+*.symvers
+*.dwo
+*.ur-safe
+.cache.mk
+.tmp_versions/
+Module.symvers
+modules.order
+
+# Python artefacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Editor / OS / Office clutter
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.~lock.*#
+.DS_Store

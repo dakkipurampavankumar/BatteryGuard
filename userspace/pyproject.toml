@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batteryguard"
+version = "1.0.0"
+description = "User-space terminal monitoring dashboard for the BatteryGuard Linux kernel module"
+readme = "../README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+batteryguard = "batteryguard.dashboard:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["batteryguard*"]
